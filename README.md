@@ -75,10 +75,10 @@ python openfeedback.py ./my-talk.mp4 --json
 
 The analysis covers content structure, delivery mechanics (energy, pacing, filler words, body language), strongest and weakest moments with timestamps, 10 actionable fixes, and a rating breakdown.
 
-## License
+## Why I built this
 
-MIT. See [LICENSE](LICENSE) for details.
+I gave a talk at Cursor Meetup Hamburg #3 about using AI agents for non-coding work. After the event I wanted honest feedback on my own talk, the kind a friend wouldn't give. So I fed the recording into Gemini and got a minute-by-minute breakdown: weak moments, filler words, pacing issues, concrete fixes.
 
-## Credits
+It worked well enough that I turned the workflow into a tool. Free, MIT, no signup.
 
 Built by [Federico De Ponte](https://floom.dev).
